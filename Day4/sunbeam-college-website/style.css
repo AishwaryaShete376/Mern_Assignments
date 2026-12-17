@@ -1,0 +1,143 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fc;
+}
+
+/* Navigation Bar */
+.navbar {
+    background-color: #15385d;
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+}
+
+.navbar-brand small {
+    display: block;
+    font-size: 10px;
+    color: #cbd5e1;
+}
+
+/* College Logo */
+.logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #f5bd36;
+    color: #15385d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Welcome Section */
+.hero-section {
+    background:
+    linear-gradient(rgba(10, 30, 55, 0.75),
+                    rgba(10, 30, 55, 0.75)),
+    url("https://images.unsplash.com/photo-1562774053-701939374585");
+
+    background-size: cover;
+    background-position: center;
+
+    height: 350px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Courses Section */
+.courses-section {
+    padding: 45px 0;
+    background-color: #f3f6fc;
+}
+
+.courses-section h2 {
+    color: #15385d;
+    font-weight: bold;
+}
+
+.course-card {
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    border-bottom: 3px solid #f5bd36;
+    height: 100%;
+}
+
+.course-card .card-body {
+    padding: 25px 15px;
+}
+
+/* Admission Section */
+.admission-section {
+    padding: 45px 0;
+    background-color: #eaf1f8;
+}
+
+.admission-section h2 {
+    color: #15385d;
+    font-weight: bold;
+}
+
+.form-box {
+    background-color: white;
+    max-width: 550px;
+    margin: 25px auto 0;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+/* Footer Section */
+.footer-section {
+    background-color: #15385d;
+    color: white;
+    padding: 25px 0;
+    font-size: 13px;
+}
+
+.footer-section h5 {
+    font-weight: bold;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 576px) {
+
+    .hero-section {
+        height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 24px;
+    }
+
+    .form-box {
+        padding: 18px;
+    }
+
+}
