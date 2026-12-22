@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+</head>
+<body>
+   <form >
+    <div class="container"  >
+        <div style="width: auto; margin: auto;">
+        <div class="row mt-4">
+          <label for="inputId" class="sm:col-2 col-form-label col-form-label-lg">Id</label>
+          <div class="sm:col-10">
+            <input
+              type="number"
+              class="form-control form-control-lg"
+              id="inputId"
+              placeholder="Student id" />
+          </div>
+        </div>
+
+        <div class="row mt-4">
+          <label for="inputId" class="sm:col-2 col-form-label col-form-label-lg">Name</label>
+          <div class="sm:col-10">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              id="inputname"
+              placeholder="Student Name" />
+          </div>
+        </div>
+
+        <div class="row mt-4">
+          <label for="inputId" class="sm:col-2 col-form-label col-form-label-lg">Age</label>
+          <div class="sm:col-10">
+            <input
+              type="number"
+              class="form-control form-control-lg"
+              id="inputage"
+              placeholder="Student Age" />
+          </div>
+        </div>
+
+        <div class="row mt-4">
+          <label for="inputId" class="sm:col-2 col-form-label col-form-label-lg">Address</label>
+          <div class="sm:col-10">
+            <input
+              type="text"
+              class="form-control form-control-lg"
+              id="inputaddress"
+              placeholder="Student Address" />
+          </div>
+        </div>
+        </div>
+       <button type="button" class="btn-solid theme-primary" onclick="submit()">Submit</button>
+        <script>
+            function submit()
+            {
+                const id=document.getElementById("inputId").value
+                const name=document.getElementById("inputname").value
+                const age=document.getElementById("inputage").value
+                const address=document.getElementById("inputaddress").value
+                console.log("Student ID- ${id}")
+                 console.log("Student Name- ${name}")
+                  console.log("Student Age- ${age}")
+                   console.log("Student address- ${address}")
+
+            }
+        </script>
+        
+</form>
+    </div>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>

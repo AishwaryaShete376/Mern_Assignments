@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Author WebPAge</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+
+        <div style="width: 30%;max-width: 600px;margin: auto; background-color: aqua;">
+            <section class="card" style="max-width: 600px">
+                <div class="card-body p-4">
+
+         
+
+        <div class="row mb-3">
+            <label for="colFormLabelSm" class="col-sm-4 col-form-label col-form-label-sm">ID</label>
+            <div class="col-sm-8">
+            <input type="number" class="form-control form-control-sm" id="inputid" placeholder="Enter Id">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label for="colFormLabelSm" class="col-sm-4 col-form-label col-form-label-sm">Name</label>
+            <div class="col-sm-8">
+            <input type="text" class="form-control form-control-sm" id="inputname" placeholder="Enter Name">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label for="colFormLabelSm" class="col-sm-4 col-form-label col-form-label-sm">Author Name</label>
+            <div class="col-sm-8">
+            <input type="text" class="form-control form-control-sm" id="inputauthor" placeholder="Enter Author Name">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label for="colFormLabelSm" class="col-sm-4 col-form-label col-form-label-sm">Type</label>
+            <div class="col-sm-8">
+            <input type="text" class="form-control form-control-sm" id="inputtype" placeholder="Enter type">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <label for="colFormLabelSm" class="sm:col-4 col-form-label col-form-label-sm">Price</label>
+            <div class="col-sm-8">
+            <input type="number" class="form-control form-control-sm" id="inputprice" placeholder="Enter Price">
+            </div>
+        </div>
+
+       <div class="d-flex justify-content-center" style="gap: 40px;">
+ <button type="button" class="btn-solid theme-primary" onclick="saveBook()" >Save</button>
+ <button type="button" class="btn-solid theme-"primary" onclick="total()"> Total</button>
+ <textarea id="totalPrice" class="form-control form-control-sm" rows="2" readonly>Total:-</textarea>
+     </div>
+
+     
+
+        </section>
+        </div>
+        </div>
+    </div>
+    <div>
+    <table class="table table-hover">
+        <thead>
+            <tr>
+                <td>Id</td>
+                <td>Name</td>
+                <td>Author Name</td>
+                <td>Type</td>
+                <td>Price</td>
+            </tr>
+            <tbody id="tbodyId"></tbody>
+            <tfoot></tfoot>
+        </thead>
+
+    </table>
+    </div>
+    <script>
+        function saveBook()
+        {
+            //(id, name, author, type, price
+            const id =document.getElementById("inputid").value
+            const name =document.getElementById("inputname").value
+            const author  =document.getElementById("inputauthor").value
+            const type =document.getElementById("inputtype").value
+            const price =document.getElementById("inputprice").value
+            console.log(price)
+            const tbody=document.getElementById("tbodyId")
+            const row=`<tr>
+                <td>${id}</td>
+                <td>${name}</td>
+                <td>${author}</td>
+                <td>${type}</td>
+                <td>${price}</td>
+
+                </tr>`
+                tbody.innerHTML+=row
+
+        }
+        function total() {
+            console.log(`button clicked`)
+            console.log(`Price- ${price}`);
+            let totalAmount=0;
+            totalAmount += price;
+        document.getElementById("totalPrice").value = "Total:- " + totalAmount.toFixed(2);
+    }
+        
+    </script>
+    
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
